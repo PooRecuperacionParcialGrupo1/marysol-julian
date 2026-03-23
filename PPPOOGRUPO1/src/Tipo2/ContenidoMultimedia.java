@@ -8,7 +8,7 @@ import java.util.Objects;
 
 /**
  *
- * @author Marysol Castaño Loaiza - David Esteban Bahamon Quintero
+ * @author Marysol Castaño Loaiza 
  */
 public abstract class ContenidoMultimedia {
     public String titulo;

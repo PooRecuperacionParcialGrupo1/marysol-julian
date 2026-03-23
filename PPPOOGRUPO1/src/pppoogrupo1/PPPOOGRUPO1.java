@@ -6,7 +6,7 @@ package pppoogrupo1;
 
 /**
  *
- * @author Marysol Castaño Loaiza - David Esteban Bahamon Quintero
+ * @author Marysol Castaño Loaiza 
  */
 public class PPPOOGRUPO1 {
 

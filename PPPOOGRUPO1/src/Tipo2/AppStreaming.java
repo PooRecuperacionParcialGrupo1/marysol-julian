@@ -1,4 +1,4 @@
-/*
+  /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
@@ -6,7 +6,7 @@ package Tipo2;
 import java.util.ArrayList;
 /**
  *
- * @author Marysol Castaño Loaiza - David Esteban Bahamon Quintero
+ * @author Marysol Castaño Loaiza 
  */
 public class AppStreaming {
     static ArrayList<Pelicula> arregloPeli = new ArrayList<>();
